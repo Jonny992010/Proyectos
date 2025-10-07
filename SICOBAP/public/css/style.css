@@ -1,0 +1,1444 @@
+* {
+    font-family: "Raleway", sans-serif;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+/*Diseños para el prehome, en donde se elige si es invitado o usuario*/
+#firstpage{
+	background:linear-gradient(rgba(255, 255, 255, 0.2),rgba(255, 253, 253, 0.2)),url(/images/fondo.jpg);
+    height: 100vh;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+    z-index: -1;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 250;
+    font-size: 19px;
+    font-style: normal;
+    padding-top: 40px;
+    padding-bottom: 230px;
+}
+#titlefirst {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 295;
+    font-style: normal;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-size: 36px;
+  }
+#firstop{
+    margin: 0 auto;
+    width: 80%;
+    background-color: white;
+}
+#infofirst{
+    text-align: center;
+    padding: 20px;
+}
+.firstimages{
+    width: 192px;
+    height: 170px;
+}
+
+#cardinvitado, #carduser{
+    padding-top: 10%;
+    border: 1px solid #419CE4;
+    border-radius: 15px;
+    display:inline-block;
+    margin: 20px;
+    height: 600px;
+    width: 45%;
+    background-color: #74C0FC;
+}
+#carduser{
+    border: 1px solid #0f161b;
+    color: white;
+    background-color: #1C2833;
+}
+#carduser,#cardinvitado:hover{
+    cursor: pointer;
+    
+}
+.note{
+    font-weight: bold;
+}
+.chooseop {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 150;
+    font-style: normal;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+.infocard{
+    font-weight: 300;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+@media only screen and (max-width: 1224px) {
+    #cardinvitado , #carduser{
+        width: 41%;
+        margin: 30px;
+    }
+}
+@media only screen and (max-width: 1110px) {
+    #firstpage{
+        background: #016c8c;
+    }
+    #cardinvitado , #carduser{
+        width: 80%;
+        height: 450px;
+    }
+}
+@media only screen and (max-width: 559px) {
+    #firstpage{
+        font-size: 15px;
+    }#titlefirst, .chooseop  {
+        font-size: 26px;
+    }
+    .firstimages{
+        width: 162px;
+        height: 140px;
+    }#cardinvitado , #carduser{
+        height: 400px;
+    }
+}
+@media only screen and (max-width: 446px) {
+    .firstimages{
+        width: 142px;
+        height: 120px;
+    }
+    #cardinvitado , #carduser{
+        margin: 10px;
+        width: 90%;
+    }
+}
+/*Diseños para la barra de navegación*/
+header {
+    position: fixed;
+    color: white;
+    background: #212529;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    z-index: 1;
+    top: 0;
+}
+nav li {
+    margin: 0;
+    padding: 0;
+    float: left;
+    position: relative;
+}
+nav a {
+    padding: 10px 25px;
+    display: block;
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+nav li ul {
+    border-radius: 18px;
+    background-color: #212529;
+    text-align: center;
+    width: auto;
+    float: left;
+    visibility: hidden;
+    position: absolute;
+    left: 0;
+    top: 42px;
+    z-index: 1;
+    opacity: 0;
+    -webkit-transition: all .25s ease;
+    -moz-transition: all .25s ease;
+    -ms-transition: all .25s ease;
+    -o-transition: all .25s ease;
+    transition: all .25s ease;
+}
+nav li:hover ul {
+    visibility: visible;
+    opacity: 1;
+}
+nav li:active ul {
+    visibility: visible;
+    opacity: 1;
+}
+nav li ul li {
+    width: 100%;
+}
+
+nav li ul li a {
+    width: 100%;
+    text-align: left;
+}
+
+nav li ul a:hover {
+    background-color: rgb(49, 104, 163);
+}
+header .logo {
+    font-size: 20px;
+}
+header nav ul li a {
+    display: block;
+    color: #ebebeb;
+    font-size: 16px;
+    padding: 10px 30px;
+    border-radius: 18px;
+    transition: 0.2s;
+}
+
+header nav ul li a:hover,
+header nav ul li a.active {
+    background: #419CE4;
+}
+.navbar2 {
+    cursor: pointer;
+    display: none;
+}
+.navbar2 div {
+    width: 30px;
+    height: 3px;
+    margin: 5px 0;
+    background: #ffffff;
+}
+@media only screen and (max-width: 900px) {
+    header {
+        padding: 0 30px;
+    }
+}
+@media only screen and (max-width: 750px) {
+    .navbar2 {
+        display: block;
+    }
+    header nav {
+        position: absolute;
+        width: 100%;
+        left: -100%;
+        top: 70px;
+        width: 100%;
+        background: #212529;
+        padding: 30px;
+        transition: 0.3s;
+    }
+    header #nav_check:checked ~ nav {
+        left: 0;
+    }
+    header nav ul {
+        display: block;
+    }
+    header nav ul li a {
+        margin: 5px 0;
+    }
+}
+/*Diseño para interfaz de elegir cuenta*/
+#opCuenta {
+    background: linear-gradient(to left, #E2E5E3, #B7E6E2);
+    height: 100vh;
+    margin: 0; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white; 
+    }
+.top {
+    position: absolute;
+    left: 40px;
+    top: 18px;
+    padding : 0px;
+}
+#imgOpCuenta {
+    max-width: 10%;
+    height: 20%;
+}
+.text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.textCuenta{
+    font-size: 24px;
+    margin: 10px 0;
+    line-height: 1.2;
+}
+.but { 
+    background-color: #6200ea;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+}
+.logo #imgOpCuenta {
+    max-width: 80%;
+    height: auto;
+    margin-top: 20px;
+}
+
+@media (min-width: 600px) {
+#opCuenta {
+flex-direction: row;
+}
+.text-container {
+flex-direction: column;
+align-items: flex-start;
+text-align: left;
+margin-right: 20px;
+}
+.textOpCuenta {
+font-size: 30px;
+}
+.logo #imgOpCuenta {
+max-width: 100%;
+margin-left: 20px;
+}
+}
+/*Diseños del homepage al tener cuenta*/
+#homed{
+    width: 100%;
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: 19px;
+    font-style: normal;
+}
+.homeimage{
+    width: 100%;
+    height: 322px;
+    background:url(/images/imghome.jpg);
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+    z-index: -1;
+}
+.infoSection{
+    display: block;
+    width: 100%;
+    height: 320px;
+    background-color: #ffffff;
+}
+#infohomepage{
+    display: grid;    
+    padding-top: 5%;
+    padding-bottom: 5%;
+    width: 100%;
+    padding-left: 20%;
+    padding-right: 20%;
+    justify-content: center;
+}
+.titleshome{
+    font-weight: 400;
+    font-size: 50px;
+    padding-bottom: 4%;
+}
+.sobrenosotros{
+    font-weight: 400;
+    font-size: 17px;
+}
+.sicobap{
+    color: #74C0FC;
+}
+#actions{
+    /*margin-top: 130px;*/
+    width: 100%;
+    background-color: #D9D9D9;
+}
+.cardsconteiner{
+    height: 570px;
+    width: 90%;
+    margin: 5% auto;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+}
+.titleactions{
+    padding-top: 5%;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 35px;
+}
+.actionscardsv1, .actionscardsv2{
+    box-shadow: 0 0 20px 2px rgba(0, 0, 0, .1);
+    border-radius: 30px;
+    width: 395px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    padding-top: 7%;
+    height: 500px;
+    background-color: #91C7F9;
+}
+.actionscardsv2{
+    background-color: white;
+}
+.actionscardsv1:hover{
+    cursor: pointer;
+    transform:scale(1.1);
+}
+.actionscardsv2:hover{
+    cursor: pointer;
+    transform:scale(1.1);
+}
+.cardsactiontitle{
+    font-weight: 400;
+    font-size: 26px;
+    padding: 23px;
+}
+.homeimages{
+    display: block;
+    width: 100%;
+    height: 30%;
+}
+.infoactioncard{
+    padding: 23px;
+    font-weight: 300;
+    font-size: 18px;
+}
+.dudasSection{
+    width: 100%;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.dudas{
+    display: block;    
+    padding-bottom: 5%;
+    width: 100%;
+    padding-left: 20%;
+    padding-right: 20%;
+    justify-content: center;
+}
+.titledudas{
+    padding-bottom: 30px;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 26px;
+}
+.contactanos{
+    font-weight: 300;
+    font-size: 16px;
+}
+footer{
+    width: 100%;
+    height: 90px;
+    background-color: #212529 ;
+}
+@media only screen and (max-width: 896px) {
+    .actionscardsv1, .actionscardsv2{
+        width: 362px;
+    }
+    .cardsconteiner{
+        flex-wrap: wrap;
+        height: 100%;
+        padding-bottom: 40px;
+    }
+}
+@media only screen and (max-width: 585px) {
+    .homeimage{
+        height: 220px;
+    }
+    #actions{
+        margin-top: 50px;
+    }
+    .actionscardsv1, .actionscardsv2{
+        height: 362px;
+    }
+    .titleshome{
+        font-size: 35px;
+    }
+    .infoSection{
+        height: 250px;
+    }
+    .sobrenosotros{
+        font-size: 13px;
+    }
+    .titleactions{
+        font-size: 25px;
+    }
+    .cardsactiontitle{
+        font-size: 20px;
+    }
+    .infoactioncard{
+        font-size: 15px;
+    }
+}
+/*Estilos del invitado*/
+#homein{
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: 19px;
+    font-style: normal;
+}
+#InvitadoSection{
+    display: block;
+    width: 100%;
+    height: 500px;
+    background-color: whitesmoke;
+    align-content: center;
+    margin-top: 13px;
+    margin-bottom: 5%;
+}
+#InfoInvitado{
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 40px solid #1C2833;
+    border-radius: 30px;
+    width: 80%;
+    height: 400px;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+#forminvitado{ 
+    display: inline-grid;
+    margin-top: 3%;
+}
+#labelcurp{
+    margin-right: 10px;
+    padding-bottom: 3%;
+
+}
+#curpin{
+    text-align: center;
+    width: 300px;
+    border: none;
+    border-bottom: 2px solid #1C2833;
+    height: 30px;
+    margin-bottom: 4%;
+}
+#btninv{
+    margin-top: 4%;
+    justify-self: center;
+    width: 200px;
+    height: 40px;
+    border: none;
+    outline: none;
+    color: white;
+    background-color: #74C0FC ;
+}
+.invitadoNota{
+    color: black;
+    font-weight: 500;
+}
+/*Estilos de la tarjetas de la guia*/
+
+.guiaestilo *{
+    font-family: "Raleway", sans-serif ;
+    font-weight: 500;
+    
+}
+.guiaestilo .introjs-tooltip-title {
+    color: #419CE4;
+    text-align: center;
+}
+.introjs-progressbar {
+    background-color: #419CE4;
+}
+.introjs-button {
+    text-shadow: none;
+    color: #ffffff;
+    background-color: #1C2833;
+}
+.introjs-button:focus {
+    border-color: white;
+    background-color: #1C2833;
+    color: white;
+}
+.introjs-button:hover {
+    background-color: #419CE4;
+    color: white;
+}
+
+.introjs-skipbutton {
+    color: #1C2833;
+    font-size: 30px;
+}
+
+/*Diseño para la interfaz para mostrar listas de Pagos, adeudos, usuarios, propietarios*/
+#historialV{
+    padding-top: 10%;
+    width: 100%;
+    text-align: center;
+    background: #85A0B5;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#titleHistorial {
+    width: 90%;
+    /*max-width: 800px;*/
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 12px;
+}
+.table-container {
+    width: 90%;
+    /*max-width: 800px;*/
+    margin: 30px 0;
+    background-color: #ACCDE5;
+    color: black;
+    border-radius: 12px;
+    overflow: hidden;
+    overflow-x: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.status-pending {
+    color: red;
+}
+
+.status-paid {
+    color: rgb(52, 156, 52);
+    font-weight: 800;
+}
+.formImg{
+    display: inline;
+    width: 40px;
+    height: 50%;
+    padding: 5px;
+    filter: invert(0.5) brightness(2);
+}
+.infoPropietarioEnAdeudo{
+    background-color: #3E5972;
+    font-size: 20px;
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+
+.formImg2{
+    display: inline;
+    width: 41px;
+    height: 40%;
+    padding: 6px;
+    filter: invert(0.5) brightness(2);
+}
+.formImg3{
+    display: inline;
+    width: 31px;
+    height: 50%;
+    padding: 5px;
+    filter: invert(0.5) brightness(2);
+}
+.imgHistorial {
+    max-width: 26%;
+    height: 46%;
+}
+#tableHistory {
+    width: 100%;
+    border-style: hidden;
+    border-collapse: collapse;
+}
+.thHistory, .tdHistory {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid white;
+    border-collapse: collapse;
+    border-bottom: 1px solid #ddd;
+}
+.thHistory {
+    background-color: #3E5972;
+    font-weight: bold;
+    color: white;
+}
+.trHistory:nth-child(even){
+    background-color: #83B1D4;
+}
+.trHistory:hover {
+    background-color: #688eb1;
+}
+
+.btnHistory {
+    background-color: #6200ea; 
+    border: none; 
+    color: white;  
+    padding: 10px 20px; 
+    text-align: center; 
+    text-decoration: none; 
+    display: inline-block; 
+    font-size: 16px; 
+    margin: 5px;
+    cursor: pointer; 
+    border-radius: 8px; 
+    transition: background-color 0.3s ease; 
+}
+.btnHistory:hover {
+    background-color: #3700b3; 
+}
+.modal {
+    display: flex;
+    backdrop-filter: blur(1.2px);
+    display: none; 
+    position: fixed; 
+    z-index: 1; 
+    left: 0;
+    top: 0;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    overflow: auto; 
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+.modal-content {
+    background-color: white;
+    margin: 10% auto; 
+    padding: 20px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 10px; 
+    color: black;
+}
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+.button-container {
+    display: flex;
+    justify-content: center; 
+    margin-top: 20px; 
+}
+
+@media (max-width: 724px) {
+    #historialV{
+        padding-top: 20%;
+    }
+}
+@media (max-width: 600px) {
+    #titleHistorial {
+        font-size: 20px;
+        padding: 15px 0;
+    }
+    .thHistory, .tdHistory {
+        padding: 10px;
+    }
+    .btnHistory {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    .modal-content {
+        margin: 15% auto;
+        width: 95%;
+    }
+}
+/*Diseño para interfaz de admin*/
+#homeadmin{
+    width: 100%;
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: 19px;
+    background-color: #223648;
+    color: rgb(180, 22, 22);
+    font-style: normal;
+    color: rgb(0, 0, 0);
+}
+.infoSectionv2{
+    display: block;
+    width: 100%;
+    height: 320px;
+    color: white;
+    background-color: #3e6181;
+}
+#actionsv2{
+    color: white;
+    /*margin-top: 130px;*/
+    width: 100%;
+    background-color: #223648;
+}
+.cardsconteinerv2{
+    height: 570px;
+    width: 90%;
+    color: white;
+    margin: 5% auto;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+}
+.actionscardsv3, .actionscardsv4{
+    box-shadow: 0 0 20px 2px rgba(0, 0, 0, .1);
+    border-radius: 30px;
+    width: 395px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    padding-top: 7%;
+    height: 500px;
+    color: white;
+    background-color: #0d6981;
+}
+.actionscardsv4{
+    color: white;
+    background-color: #2496b3;
+}
+.actionscardsv3:hover, .actionscardsv4:hover{
+    cursor: pointer;
+    transform:scale(1.1);
+}
+.actionscardsv3:active, .actionscardsv4:active{
+    transform: translateY(4px);
+    background-color: #71b0c0;
+}
+
+.curpSection{
+    color: white;
+    display: block;
+    padding-top: 6%;
+    width: 100%;
+    height: 300px;
+    background-color: #1c2d3b;
+}
+#btnCurp{
+    width: 30%;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #2496b3;
+    color: white;
+    box-shadow: 0 4px #29aaca;
+    border: none;
+    cursor: pointer;
+	transition: .5s;
+    outline: none;
+}
+#btnCurp:hover{
+    background-color: #2fc0e4;
+}
+#btnCurp:active {
+    background-color: #2fc0e4;
+    box-shadow: 0 5px #29aaca;
+    transform: translateY(5px);
+}
+.modaladmin{
+    display: flex;
+    backdrop-filter: blur(1.2px);
+    position: fixed;
+    display: none;
+    z-index: 1; 
+    left: 0;
+    top: 0;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+.modal-contentadmin{
+    align-content: center;
+    height: 40%;
+    background-color: #19a6c9 ;
+    margin: 10% auto; 
+    padding: 20px;
+    border: 1px solid #09404e;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 24px;
+}
+
+.divBtnadmin{
+    margin-top: 25px;
+}
+.close-btn{
+    margin-top: -24px;
+    color: #ffffff;
+    float: right;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btnAdmi{
+    cursor: pointer;
+    border-radius: 24px;
+    width: 100px;
+    font-size: 14px;
+    padding: 6px 12px;
+    margin: 0 10px;
+    height: 50px;
+    color: white;
+    border: none;
+    background-color: #22849c;
+}
+.btnAdmi:hover{
+    background-color: #348ea5;
+}
+.btnAdmi:active {
+    background-color: #3fb9d8;
+    box-shadow: 0 5px #29aaca;
+    transform: translateY(3px);
+}
+@media only screen and (max-width: 896px) {
+    .actionscardsv3, .actionscardsv4{
+        width: 362px;
+    }
+    .cardsconteinerv2{
+        flex-wrap: wrap;
+        height: 100%;
+        padding-bottom: 40px;
+    }
+    #btnCurp{
+        width: 40%;
+        height: 60px;
+    }
+}
+@media only screen and (max-width: 585px) {
+    #homeadmin{
+        background-color: #3e6181;
+    }
+    #actionsv2{
+        margin-top: 50px;
+    }
+    .actionscardsv3, .actionscardsv4{
+        height: 362px;
+    }
+    .infoSectionv2{
+        height: 250px;
+    }
+    #btnCurp{
+        width: 60%;
+        height: 60px;
+    }
+}
+/*Diseños para login y register*/
+.text-danger {
+    color: red;
+    font-size: 0.9em;
+}
+.formLoginReg{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ACCDE5;
+}
+.formContainer{
+    display: flex;
+    background-color: white;
+    width: 70%;
+    height: 77%;
+    border-radius: 30px;
+}
+.formContainerv2{
+    display: flex;
+    background-color: white;
+    width: 70%;
+    height: 90%;
+    border-radius: 30px;
+}
+.imgForms{
+    width: 50%;
+    height: 100%;
+    background:url(/images/imghome.jpg);
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+.formDesign{
+    height: 100%;
+    width: 50%;
+    margin: 0 auto;
+    align-content: center;
+
+}
+.titleForm{
+    font-size: 25px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 9%;
+}
+.form-group {
+    padding-left: 10%;
+    padding-right: 10%;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.form-group label {
+    font-size: 18px;
+    font-weight: 350;
+    display: block;
+    margin-bottom: 5px;
+}
+.rememberme{
+    font-size: 15px;
+    font-weight: 350;
+    margin-left: 10%;
+    margin-bottom: 15px;
+}
+
+.form-group input, select {
+    width: 100%;
+    padding: 8px;
+    font-size: 18px;
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    border-radius: 4px;
+    border-color: #15171a;
+    outline: none;
+    box-shadow: #52A0E8 ;
+    transition: .5s;
+    margin-bottom: 4px;
+}
+input:focus {
+    box-shadow: #016c8c;
+    border-color: #52A0E8;
+}
+.btnForm{
+    display: block;
+    font-size: 18px;
+    font-weight: 400;
+    margin-left: 10%;
+    margin-right: 10%;
+    height: 43px;
+    width: 80%;
+    background-color: #91C7F9;
+    border-radius: 15px;
+    border-color: #52A0E8;
+    cursor: pointer;
+	transition: .5s;
+    outline: none;
+    text-transform: uppercase;
+}
+.btnForm:hover{
+    background-color: rgb(88, 159, 235);
+    border-color: #52A0E8;
+    
+}
+.btnForm:active, .btnForm:focus {
+    box-shadow: #52A0E8;
+    outline: #52A0E8;
+}
+.ContinuarInvitado{
+    text-align: center;
+    margin-top: 15px;
+    color: #52A0E8;
+    font-weight: 600;
+}
+.ContinuarInvitado:hover{
+    color: #1b354e;
+    cursor: pointer;
+}
+/*Diseño para el formulario para los propietarios*/
+
+.formPropietario{
+    min-height: 100vh;
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    background: #0d6981;
+}
+.containerPropietario{
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 0 15px;
+    background-color: #fff;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+.containerPropietario .titleFormHabitantes{
+    text-align:center;
+    position: relative;
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.containerPropietario .formProp .fields{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.formProp .fields .input-field{
+    display: flex;
+    width: calc(100% / 3 - 15px);
+    flex-direction: column;
+    margin: 4px 0;
+}
+.input-field .labelProp{
+    font-size: 12px;
+    font-weight: 500;
+    color: #2e2e2e;
+}
+.input-field .inputProp{
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    outline: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #333;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    padding: 0 15px;
+    height: 42px;
+    margin: 8px 0;
+}
+.input-field .inputProp :focus,
+.input-field:focus{
+    box-shadow: 0 3px 6px rgba(0,0,0,0.13);
+}
+.input-field,
+.input-field {
+    color: #707070;
+}
+.input-field:valid{
+    color: #333;
+}
+.containerPropietario .formProp .btnProp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    max-width: 200px;
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 5px;
+    margin: 25px 0;
+    background-color: #5B99C2;
+    transition: all 0.3s linear;
+    cursor: pointer;
+}
+.containerPropietario .formProp .btnPropC{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    max-width: 200px;
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 5px;
+    margin: 25px 0;
+    background-color: #5B99C2;
+    transition: all 0.3s linear;
+    cursor: pointer;
+}
+.containerPropietario .formProp .btnPropv2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    max-width: 200px;
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 5px;
+    margin: 25px 0;
+    background-color: #6482AD;
+    transition: all 0.3s linear;
+    cursor: pointer;
+}
+.containerPropietario .formProp .btnText{
+    font-size: 14px;
+    font-weight: 400;
+}
+.formProp .btnProp:hover{
+    background-color: #265df2;
+}
+.formProp .btnPropv2:hover{
+    background-color: #265df2;
+}
+.formProp .btnProp,
+.formProp{
+    margin: 0 6px;
+}
+.formProp .buttons{
+    display: flex;
+    align-items: center;
+}
+.formProp .buttons .btnProp {
+    margin-right: 14px;
+}
+.volverAdmin{
+    text-align: center;
+    color: #52A0E8;
+    font-weight: 600;
+}
+.volverAdmin:hover{
+    color: #1b354e;
+    cursor: pointer;
+}
+
+@media (max-width: 750px) {
+    .containerPropietario .formProp{
+        overflow-y: scroll;
+    }
+    .containerPropietario .formProp::-webkit-scrollbar{
+       display: none;
+    }
+    .formProp .fields .input-field{
+        width: calc(100% / 2 - 15px);
+    }
+}
+
+@media (max-width: 550px) {
+    .formProp .fields .input-field{
+        width: 100%;
+    }
+}
+
+/*Diseño para formulario de pagos*/
+#bodyPagos {
+    background-color: #BEDAF3;
+    color: #333;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 400px;
+}
+.container .titlePagos {
+    color: #003366;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.group {
+    margin-bottom: 15px;
+}
+.group .labelPagos {
+    display: block;
+    margin-bottom: 5px;
+}
+.group .inputPagos {
+    width: calc(100% - 15px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.groupPagos{
+    display: flex;
+    justify-content: space-evenly;
+}
+.btnPagos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    width: 120px;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 5px;
+    margin-bottom: 3%;
+    background-color: #5B99C2;
+    transition: all 0.3s linear;
+    cursor: pointer;
+}
+.btnPagos:hover{
+ background-color: #265df2;
+}
+.selectPagos {
+    width: calc(96%);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.group .inputPagos:focus {
+    border-color: #003366;
+}
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.volverAdmin{
+text-align: center;
+color: #52A0E8;
+font-weight: 600;
+}
+.volverAdmin:hover{
+    color: #1b354e;
+    cursor: pointer;
+}
+
+/*Diseño comprobante*/
+.containerPropietario .titleComp{
+    text-align:center;
+    position: relative;
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    background-color: #69b2f7;
+}
+.containerPropietario .formComp .fieldsComp{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.formComp .fieldsComp .input-fieldComp{
+    display: flex;
+    width: calc(100% / 3 - 15px);
+    flex-direction: column;
+    margin: 4px 0;
+}
+.input-fieldComp .labelProp{
+    font-size: 12px;
+    font-weight: 500;
+    color: #2e2e2e;
+}
+.input-fieldComp .inputProp{
+    border-right: none;
+    border-left: none;
+    border-top: none;
+    outline: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #333;
+    border-radius: 5px;
+    height: 42px;
+    margin: 8px 0;
+}
+.input-fieldComp .inputProp :focus,
+.input-fieldComp:focus{
+    box-shadow: 0 3px 6px rgba(0,0,0,0.13);
+}
+.input-fieldComp,
+.input-fieldComp {
+    color: #707070;
+}
+.input-fieldComp:valid{
+    color: #333;
+}
+.containerPropietario .formComp .btnProp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    max-width: 200px;
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 5px;
+    margin: 25px 0;
+    background-color: #5B99C2;
+    transition: all 0.3s linear;
+    cursor: pointer;
+}
+/*Estilos para mostrar errores en forms*/
+.error{
+    color: red;
+}
+.error1{
+    border: 1px solid red;
+}
+/*Diseño para el boton para agregar nuevos registros*/
+.bntAgregar, .formSearch {
+    margin-top: 30px;
+	display: flex;
+	height: 50px;
+	padding: 0;
+	background: #003366;
+	border: none;
+	outline: none;
+	border-radius: 5px;
+	overflow: hidden;
+	font-family: "Quicksand", sans-serif;
+	font-size: 16px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.bntAgregar:hover, .formSearch:hover{
+	background: #0b559e;
+}
+
+.bntAgregar:active, .formSearch:active {
+	background: #095199;
+}
+
+.button__text,
+.button__icon, .textSearch {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 24px;
+	color: #fff;
+	height: 100%;
+    font-weight: 600;
+}
+.textSearch{
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.button__icon {
+	font-size: 1.5em;
+	background: rgba(0, 0, 0, 0.08);
+}
+.agregarSearchSection{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.btnBorrar{
+    border: none;
+    background: transparent;
+}

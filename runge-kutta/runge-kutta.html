@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método de Runge-Kutta</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/10.6.4/math.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h2>Método de Runge-Kutta</h2>
+    <div class="container">
+        <label for="funcion">y' = </label>
+        <input type="text" id="funcion" value="y">
+
+        <label for="x0">Inicial x:</label>
+        <input type="number" id="x0" value="0">
+
+        <label for="y0">Inicial y:</label>
+        <input type="number" id="y0" value="1">
+
+        <label for="x">Punto de aproximación:</label>
+        <input type="number" id="x" value="1">
+
+        <label for="h">Tamaño del paso:</label>
+        <input type="number" id="h" value="0.1">
+
+        <label for="sol_exacta">Solución exacta (opcional):</label>
+        <input type="text" id="sol_exacta" value="e^x">
+
+        <button onclick="calcularRungeKutta()">Calcular</button>
+    </div>
+
+    <h3>Resultados:</h3>
+    <pre id="resultado"></pre>
+    <p class="resultado-exacto" id="resultado-exacto"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
